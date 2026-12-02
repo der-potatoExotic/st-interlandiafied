@@ -1,3 +1,5 @@
+-- CREATED BY ZEEXOTIC42
+
 function on_xml_read()
   	
   RegisterScriptCallback("on_xml_read", function(xml_file_name, xml_obj)
@@ -50,7 +52,7 @@ function on_xml_read()
 			local el = res[1]
 			local txt = xml_obj:getText(el)
 			if txt then
-			  xml_obj:setText(el, "Welcome to your hellhole soldier. Unless you want to be sent to the camp by the Ministry after you tried to smuggle potato peels to other troops, you'll be assigned on a tour of duty. As you know by now, everyone will try to kill you, including the traitors that have entered the area so trust no one, and shoot first before asking any questions. Your tour of duty will take you all around the zone.\n \nThe contacts have been sent to your PDA and it is your duty to meet them. Make no mistakes and Interlandia will be happy. Glory to Erdmann, you are dismissed.")
+			  xml_obj:setText(el, "Welcome to your hellhole soldier. Unless you want to be sent to the camp by the Ministry after you tried to smuggle potato peels to other stationed troops, you'll be assigned on a tour of duty. As you know by now, everyone will try to kill you, including the traitors that have entered the area so trust no one, and shoot first before asking any questions. Your tour of duty will take you all around the zone.\n \nThe contacts have been sent to your PDA and it is your duty to meet them. Make no mistakes and Interlandia will be happy. Glory to Erdmann, you are dismissed.")
 			end
 		end
 		res = xml_obj:query("string[id=" .. __mod_interlandiafied_internal_common__.gets_ltx_n("kuz_story_end") .. "] > text")
@@ -163,7 +165,7 @@ function on_xml_read()
 			local el = res[1]
 			local txt = xml_obj:getText(el)
 			if txt then
-				xml_obj:setText(el, "Colonel Kuznetsov has asked me to bring him 8,000 IM as a demonstration of my loyalty.")
+				xml_obj:setText(el, "Colonel Kuznetsov has asked me to bring him 8,000 IM as a loyalty to the Partei.")
 			end
 		end
 		res = xml_obj:query("string[id=" .. __mod_interlandiafied_internal_common__.gets_ltx_n("agr_kir_basic_tools_text") .. "] > text")

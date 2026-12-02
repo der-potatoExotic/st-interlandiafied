@@ -1,4 +1,5 @@
--- INTERNAL FUNCTION HELPERS GO HERE.
+-- CREATED BY ZEEXOTIC42
+-- NOTE: INTERNAL FUNCTION HELPERS GO HERE.
 
 -- CORE VARIABLE. DO NOT TOUCH.
 local __internal__st_interlandiafied_ltx__ = ini_file("mod_script__interlandia_early.ltx")

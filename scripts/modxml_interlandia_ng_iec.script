@@ -1,3 +1,5 @@
+-- CREATED BY ZEEXOTIC42
+
 function on_xml_read()
   RegisterScriptCallback("on_xml_read", function(xml_file_name, xml_obj)
     if xml_file_name == __mod_interlandiafied_internal_common__.gets_ltx_n("faction_select") then
