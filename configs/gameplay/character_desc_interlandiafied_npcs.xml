@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xml>
+    <specific_character id="interlandian_katherine_ekaterina_erdmann">
+        <!-- Add based ffrom this: https://github.com/nltp-ashes/Western-Goods/blob/develop/src/npcs/gamedata/configs/gameplay/character_desc_western_goods_npcs.xml -->
+    </specific_character>
+</xml>
