@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <xml>
-    <specific_character id="interlandian_katherine_ekaterina_erdmann">
+    <specific_character id="interlandian_katherine_ekaterina_erdmann" team_default="1">
         <!-- Add based ffrom this: https://github.com/nltp-ashes/Western-Goods/blob/develop/src/npcs/gamedata/configs/gameplay/character_desc_western_goods_npcs.xml -->
+        <name>katherine_ekaterina_erdmann_name</name>
+        <bio>katherine_ekaterina_erdmann_bio</bio>
+        <icon>actors\soldier\soldier_commander</icon> <!-- TEMPORARY ONLY UNTIL I CAN SOMEHOW MODEL HER -->
     </specific_character>
 </xml>
