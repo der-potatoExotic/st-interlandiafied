@@ -21,11 +21,5 @@ Currently, there are only text modifications and texture edits. In the future, K
 ## Credits
 <img src="repo_res/pictures/^w^.png" height="150">
 
-[Myself](https://github.com/der-potatoExotic) lmao
-# LICENSE: 
-
-Original textures belong to S.T.A.L.K.E.R Anomaly, the logo of Interlandia is not mine and is taken from the Wiki along with fanarts that I may have taken just for this. The codes are mine though.  
-The oggs that are in this mod belongs to Interlandia Partei, specifically [here](https://youtu.be/zwxUdwQ3X7A?si=wsIUnuOA8WB8nLHA).
-
-
+[Myself](https://github.com/der-potatoExotic) lmao <br>
 See behind the scenes [here](repo_res/mds/bts.md).
