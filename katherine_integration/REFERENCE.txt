@@ -1,0 +1,5 @@
+https://sdk.stalker-game.com/en/index.php?title=Creating_unique_NPCs
+https://sdk.stalker-game.com/en/index.php?title=Creating_squad_and_setting_up_its_logic
+https://github.com/Tosox/STALKER-Anomaly-gamedata/tree/v1.5.3/gamedata/configs
+https://anomaly-modding-book.netlify.app/docs/tutorials/quests/npc-creation
+https://sdk.stalker-game.com/en/index.php?title=Logic
