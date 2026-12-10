@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="Windows-1251"?>
+<!-- 
+    CREATED BY ZEEXOTIC42
+    LICENSED AS MIT
+    NOTE: NONE
+-->
+
+<game_dialogs>
+    <dialog id="katherine_ekaterina_erdmann_start">
+        <phrase_list>
+            <phrase id="0">
+                <text>katherine_erdmann_about</text>
+                <next>2</next>
+            </phrase>
+            <phrase id="1">
+                <text>katherine_erdmann_insult</text>
+                <next>3</next>
+            </phrase>
+            <phrase id="2">
+                <text>katherine_erdmann_self</text>
+            </phrase>
+            <phrase id="3">
+                <text>katherine_erdmann_pissed</text>
+                <action>interlandiafied_katherine.piss_off_katherine</action>
+            </phrase>
+        </phrase_list>
+    </dialog>
+</game_dialogs>

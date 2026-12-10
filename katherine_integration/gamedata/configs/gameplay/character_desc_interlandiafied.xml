@@ -1,5 +1,23 @@
 <?xml version="1.0" encoding="Windows-1251"?>
 <!-- 
     CREATED BY ZEEXOTIC42
-    REWRITTEN DUE TO WESTERN GOODS BEING CC BY-NC-SA 4.0 LMAO
+    LICENSED AS MIT
+    NOTE: NONE
 -->
+
+<xml>
+    <specific_character id="interlandian_katherine_ekaterina_erdmann" team_default="1">
+        <name>interlandian_katherine_ekaterina_erdmann_name</name>
+        <bio>interlandian_katherine_ekaterina_erdmann_bio</bio>
+        <class>interlandian_katherine_ekaterina_erdmann</class>
+        <snd_config>characters_voice\human\military_1</snd_config>
+        <visual>actors\mnp_npc_remeik\girl</visual>
+        <supplies>
+            wpn_rpg7 = 1 \n
+            wpn_glock = 1 \n
+            wpn_knife = 1 \n
+            army_patch = 1
+        </supplies>
+        <start_dialog>katherine_ekaterina_erdmann_start</start_dialog>
+    </specific_character>
+</xml>

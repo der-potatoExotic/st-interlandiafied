@@ -1,0 +1,13 @@
+--[[
+    CREATED BY ZEEXOTIC42
+    LICENSED AS MIT
+    NOTE: NONE
+]]
+
+function piss_off_katherine()
+    local kathy = level.get_target_obj()
+
+    if target then
+        target:set_relation(game_object.enemy, db.actor())
+    end
+end
