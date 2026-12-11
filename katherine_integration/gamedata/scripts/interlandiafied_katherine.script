@@ -7,7 +7,7 @@
 function piss_off_katherine()
     local kathy = level.get_target_obj()
 
-    if target then
-        target:set_relation(game_object.enemy, db.actor())
+    if kathy then
+        kathy:set_relation(game_object.enemy, db.actor())
     end
 end

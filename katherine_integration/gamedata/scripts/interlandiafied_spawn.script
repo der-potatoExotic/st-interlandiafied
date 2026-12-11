@@ -1,0 +1,23 @@
+--[[
+    CREATED BY ZEEXOTIC42
+    LICENSED AS MIT
+    NOTE: NONE
+]]
+
+function spwan_katherine()
+    if not has_alife_info("katherine_spawned") then
+        if not get_story_se_object("interlandian_katherine_ekaterina_erdmann_squad") then
+            local smart = SIMBOARD.smarts_by_name["agr_smart_terrain_1_6_near_2"]
+            local squad = SIMBOARD:spawn_squad(smart, "interlandian_katherine_ekaterina_erdmann_squad")
+            squad.scripted_target = smart:name()
+        end
+
+        if get_story_se_object("interlandian_katherine_ekaterina_erdmann_squad") then
+            give_info("katherine_spawned")
+        end
+    end
+end
+
+function on_game_start()
+    RegisterScriptCallback("actor_on_first_update", spwan_katherine)
+end

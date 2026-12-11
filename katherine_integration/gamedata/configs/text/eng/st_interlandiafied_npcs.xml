@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="Windows-1251"?>
+<!-- 
+    CREATED BY ZEEXOTIC42
+    UNLICENSED AS OF NOW
+    NOTE: 
+    WRITTEN FROM MEMORY, THE CODE BELOW USES THIS AS REFERENCE: https://docs.google.com/document/d/1sz06F3Nk_5N2jXvYezvpyks0X_5IEj2y_yxJSAVnKi0/edit?usp=sharing
+    BTW is this something of a quirk or why is it st_modname_npcs?
+-->
+
+<!-- Is it table or view... -->
+<string_table>
+    <string id="interlandian_katherine_ekaterina_erdmann_name">
+        <text>Katherine Erdmann</text>
+    </string>
+    <string id="interlandian_katherine_ekaterina_erdmann_bio">
+        <text>A German-Belarusian woman who holds little to no actual political power. It is unknown why she was sent here.</text>
+    </string>
+
+    <!-- Moving this to here should work?? -->
+     
+</string_table>

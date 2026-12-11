@@ -2,11 +2,12 @@
 <!-- 
     CREATED BY ZEEXOTIC42
     LICENSED AS MIT
-    NOTE: NONE
+    NOTE: IT'S dialogs_[modname]_npcs FOR WHATEVER REASON.
 -->
 
 <game_dialogs>
     <dialog id="katherine_ekaterina_erdmann_start">
+        <text>katherine_erdmann_dialog_start</text>
         <phrase_list>
             <phrase id="0">
                 <text>katherine_erdmann_about</text>

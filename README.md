@@ -23,3 +23,7 @@ Currently, there are only text modifications and texture edits. In the future, K
 
 [Myself](https://github.com/der-potatoExotic) lmao <br>
 See behind the scenes [here](repo_res/mds/bts.md).
+
+## NOTE
+
+Don't like your art being inside this crappy repo? Just contact me, it's that simple and I will nuke it away lol

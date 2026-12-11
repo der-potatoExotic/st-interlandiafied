@@ -3,3 +3,5 @@ https://sdk.stalker-game.com/en/index.php?title=Creating_squad_and_setting_up_it
 https://github.com/Tosox/STALKER-Anomaly-gamedata/tree/v1.5.3/gamedata/configs
 https://anomaly-modding-book.netlify.app/docs/tutorials/quests/npc-creation
 https://sdk.stalker-game.com/en/index.php?title=Logic
+https://github.com/Tosox/STALKER-Anomaly-gamedata/blob/v1.5.3/gamedata/scripts/game_relations.script
+https://anomaly-modding-book.netlify.app/docs/tutorials/quests/dialogues

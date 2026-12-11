@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="Windows-1251"?>
+<!-- 
+    CREATED BY ZEEXOTIC42
+    LICENSED AS MIT
+    NOTE: PLEASE DON'T FUCKING FORGET TO USE game_dialogs, NOT string_table!
+    ANOTHER NOTE: I HATE MYSELF, IT IS string_table!
+    ANOTHER ONE: IT'S st_[mmodname]_dialogs, IDFK
+    GODDAMN: I NEED TO WRAP IT IN <text></text> WHY DIDN'T I REALIZE THIS
+-->
+
+<string_table>
+    <string id="katherine_erdmann_dialog_start">
+        <text>Good day, dear citizen.</text>
+    </string>
+    <string id="katherine_erdmann_about">
+        <text>Who are you again? I forgot.</text>
+    </string>
+    <string id="katherine_erdmann_self">
+        <text>I am Katherine Erdmann, the woman that you always see everywhere on propagandas. I can cook too and that's all you need to know.</text>
+    </string>
+    <string id="katherine_erdmann_insult">
+        <text>Fuck you, Katherine!</text>
+    </string>
+    <string id="katherine_erdmann_pissed">
+        <text>Enjoy this, you traitor!</text>
+    </string>
+</string_table>
