@@ -12,16 +12,43 @@
     <string id="katherine_erdmann_dialog_start">
         <text>Good day, dear citizen.</text>
     </string>
+    <string id="katherine_erdmann_dialog_start_1">
+        <text>Hello.</text>
+    </string>
+    <string id="katherine_erdmann_dialog_start_2">
+        <text>Are you new around here? I haven't seen you before...</text>
+    </string>
+    <string id="katherine_erdmann_dialog_start_3">
+        <text>Yes, I am new here. Who are you?</text>
+    </string>
+    <string id="katherine_erdmann_dialog_start_4">
+         <text>I am Katherine Erdmann, I'm the woman that you always see on propagandas and on Katherine's Cooking Show.</text>
+    </string>
+    <string id="katherine_erdmann_dialog_start_5">
+        <text>Right, I forgot. Why are you here too?</text>
+    </string>
+    <string id="katherine_erdmann_dialog_start_6">
+        <text>Because I can be here. Now go, unless you want to meet the same fate as someone did some times ago.</text>
+    </string>
+    <string id="katherine_erdmann_dialog_start_end">
+        <text>Alright.</text>
+    </string>
     <string id="katherine_erdmann_about">
         <text>Who are you again? I forgot.</text>
     </string>
     <string id="katherine_erdmann_self">
-        <text>I am Katherine Erdmann, the woman that you always see everywhere on propagandas. I can cook too and that's all you need to know.</text>
+        <text>I am Katherine Erdmann, the woman that you always see everywhere on propagandas. I can cook with my own show too and that's all you need to know.</text>
     </string>
     <string id="katherine_erdmann_insult">
         <text>Fuck you, Katherine!</text>
     </string>
     <string id="katherine_erdmann_pissed">
         <text>Enjoy this, you traitor!</text>
+    </string>
+    <string id="katherine_erdmann_curious">
+        <text>What is it, citizen?</text>
+    </string>
+    <string id="katherine_erdmann_ask_something">
+        <text>I want to say something, Erdmann.</text>
     </string>
 </string_table>

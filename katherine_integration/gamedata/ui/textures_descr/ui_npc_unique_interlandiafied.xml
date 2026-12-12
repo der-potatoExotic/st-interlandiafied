@@ -1,4 +1,3 @@
-<?xml version="1.0" encoding="Windows-1251"?>
 <!-- 
     CREATED BY ZEEXOTIC42
     LICENSED AS CC BY-NC-SA 4.0
@@ -6,7 +5,7 @@
 
 <w>
     <!-- LMAO this is only Katherine anyway -->
-    <file name="ui\misc\ui_interlandiafied_npcs">
+    <file name="ui\misc\ui_interlandiafied_npcs.dds">
         <texture id="ui_kathy_icon_dds" x="0" y="0" width="165" height="108"/>
     </file>
 </w>

@@ -1,0 +1,58 @@
+---@meta
+
+--[[
+    CREATED BY ZEEXOTIC42
+    LICENSED AS MIT
+    NOTE: LUALS META HELPER WHILST DEVELOPING THIS MOD
+]]
+
+---@class CDialogScriptHelper
+local CDialogScriptHelper = {}
+
+---@param str string
+function CDialogScriptHelper:AddPrecondition(str) end
+
+---@param str string
+function CDialogScriptHelper:AddAction(str) end
+
+---@param str string
+function CDialogScriptHelper:AddHasInfo(str) end
+
+---@param str string
+function CDialogScriptHelper:AddDontHasInfo(str) end
+
+---@param str string
+function CDialogScriptHelper:AddGiveInfo(str) end
+
+---@param str string
+function CDialogScriptHelper:AddDisableInfo(str) end
+
+
+---@class CPhrase
+local CPhrase = {}
+
+---comment
+---@param text string
+function CPhrase:SetText(text) end
+
+---C++: GetPhraseHelper
+---@return CDialogScriptHelper
+function CPhrase:GetPhraseScript() end
+
+
+
+
+
+
+---@class CPhraseDialog
+local CPhraseDialog = {}
+
+
+---comment
+---@param text string
+---@param phrase_id string
+---@param prev_phrase_id string
+---@param goodwil_level integer
+function CPhraseDialog:AddPhrase(text, phrase_id, prev_phrase_id, goodwil_level) end
+
+

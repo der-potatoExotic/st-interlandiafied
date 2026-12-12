@@ -6,23 +6,112 @@
 -->
 
 <game_dialogs>
-    <dialog id="katherine_ekaterina_erdmann_start">
-        <text>katherine_erdmann_dialog_start</text>
+    <dialog id="katherine_ekaterina_erdmann_start" priority="20">
+        <dont_has_info>katherine_ekaterina_erdmann_start1</dont_has_info>
+        <phrase_list>
+            <phrase id="0">
+                <text>katherine_erdmann_dialog_start</text>
+                <next>1</next>
+            </phrase>
+            <phrase id="1">
+                <text>katherine_erdmann_dialog_start_1</text>
+                <next>2</next>
+            </phrase>
+            <phrase id="2">
+                <text>katherine_erdmann_dialog_start_2</text>
+                <next>3</next>
+            </phrase>
+            <phrase id="3">
+                <text>katherine_erdmann_dialog_start_3</text>
+                <next>4</next>
+            </phrase>
+            <phrase id="4">
+                <text>katherine_erdmann_dialog_start_4</text>
+                <next>5</next>
+            </phrase>
+            <phrase id="5">
+                <text>katherine_erdmann_dialog_start_5</text>
+                <next>6</next>
+            </phrase>
+            <phrase id="6">
+                <text>katherine_erdmann_dialog_start_6</text>
+                <next>7</next>
+            </phrase>
+            <phrase id="7">
+                <give_info>katherine_ekaterina_erdmann_start1</give_info>
+                <text>katherine_erdmann_dialog_start_end</text>
+                <action>dialogs.break_dialog</action>
+                <is_final>1</is_final>
+            </phrase>
+        </phrase_list>
+    </dialog>
+
+    <dialog id="katherine_ekaterina_erdmann_dialog_start" priority="10">
+        <phrase_list>
+            <phrase id="0">
+                <text/>
+                <next>1</next>
+            </phrase>
+            <phrase id="1">
+                <text>katherine_erdmann_dialog_start</text>
+            </phrase>
+        </phrase_list>
+    </dialog>
+
+    <dialog id="katherine_ekaterina_erdmann_about">
         <phrase_list>
             <phrase id="0">
                 <text>katherine_erdmann_about</text>
-                <next>2</next>
+                <next>1</next>
             </phrase>
             <phrase id="1">
-                <text>katherine_erdmann_insult</text>
-                <next>3</next>
-            </phrase>
-            <phrase id="2">
                 <text>katherine_erdmann_self</text>
             </phrase>
-            <phrase id="3">
+        </phrase_list>
+    </dialog>
+
+    <dialog id="katherine_ekaterina_erdmann_insult">
+        <phrase_list>
+            <phrase id="0">
+                <text>katherine_erdmann_insult</text>
+                <next>1</next>
+            </phrase>
+            <phrase id="1">
                 <text>katherine_erdmann_pissed</text>
-                <action>interlandiafied_katherine.piss_off_katherine</action>
+                <action>dialogs_devushka.poluchit_po_litsu</action>
+            </phrase>
+        </phrase_list>
+    </dialog>
+
+    <dialog id="katherine_ekaterina_erdmann_new">
+        
+    </dialog>
+
+    <dialog id="katherine_ekaterina_erdmann_new_main">
+        <phrase_list>
+            <phrase id="0">
+                <text>katherine_erdmann_ask_something</text>
+                <next>1</next>
+            </phrase>
+            <phrase id="1">
+                <text>katherine_erdmann_curious</text>
+                <next>2</next>
+                <next>4</next>
+            </phrase>
+            <phrase id="2">
+                <text>katherine_erdmann_about</text>
+                <next>3</next>
+            </phrase>
+            <phrase id="3">
+                <text>katherine_erdmann_self</text>
+            </phrase>
+            <phrase id="4">
+                <text>katherine_erdmann_insult</text>
+                <next>5</next>
+            </phrase>
+            <phrase id="5">
+                <text>katherine_erdmann_pissed</text>
+                <action>dialogs_devushka.poluchit_po_litsu</action>
             </phrase>
         </phrase_list>
     </dialog>

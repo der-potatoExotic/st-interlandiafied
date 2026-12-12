@@ -11,11 +11,16 @@
         <bio>interlandian_katherine_ekaterina_erdmann_bio</bio>
         <class>interlandian_katherine_ekaterina_erdmann</class>
         <icon>ui_kathy_icon_dds</icon>
-        <snd_config>characters_voice\human\military_1</snd_config> <!-- TEMPORARY-->
+        <map_icon x="1" y="4"></map_icon>
+        <snd_config>characters_voice\human\military_1\</snd_config> <!-- TEMPORARY-->
         <visual>actors\mnp_npc_remeik\girl</visual> <!-- TEMPORARY UNTIL I MAKE THE MODEL-->
+        <terrain_sect>stalker_terrain</terrain_sect>
         <supplies>
-            wpn_rpg7 = 1 \n
+            [spawn] \n
+            wpn_rpg7 = 1 \n <!-- PLEASE DO NOT REMOVE -->
             wpn_glock = 1 \n
+            ammo_9x19_fmj = 1 \n
+            ammo_og-7b = 2 \n
             wpn_knife = 1 \n
             army_patch = 1
         </supplies>
@@ -24,7 +29,10 @@
         <reputation>2000</reputation>
         <!-- Remind me not to look at this site again: https://sdk.stalker-game.com/en/index.php?title=Creating_unique_NPCs -->
         <money min="1000" max="4000" infinitive="0"></money>
-        <start_dialog>katherine_ekaterina_erdmann_start</start_dialog>
-
+        <start_dialog>katherine_ekaterina_erdmann_dialog_start</start_dialog>
+        <actor_dialog>katherine_ekaterina_erdmann_new_main</actor_dialog>
+        <!-- <actor_dialog>katherine_ekaterina_erdmann_about</actor_dialog>
+        <actor_dialog>katherine_ekaterina_erdmann_insult</actor_dialog> -->
+        <actor_dialog>actor_break_dialog</actor_dialog>
     </specific_character>
 </xml>

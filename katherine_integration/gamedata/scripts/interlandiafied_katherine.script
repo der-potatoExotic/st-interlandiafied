@@ -8,6 +8,19 @@ function piss_off_katherine()
     local kathy = level.get_target_obj()
 
     if kathy then
-        kathy:set_relation(game_object.enemy, db.actor())
+        kathy:set_relation(game_object.enemy, db.actor)
+    end
+end
+
+
+---comment
+---@param dialog CPhrase
+---@return
+function katherine_greet(dialog)
+    if(dialog == nil) then return end
+    if not has_alife_info("katherine_ekaterina_erdmann_start1") then
+        ---@type CPhrase
+        local phrase_0 = dialog:AddPhrase("katherine_erdmann_dialog_start", "0", "", -10000)
+        
     end
 end

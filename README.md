@@ -11,7 +11,7 @@ It's quite simple, really. There are very few Interlandia mods (As far as I know
 ## Features
 <img src="repo_res/anims/v2webp/EHEHEHEH.webp" height ="300">
 
-Currently, there are only text modifications and texture edits. In the future, Katherine will make a debut (one way or another). ([See future plans](repo_res/mds/plans.md))
+Currently, there are only text modifications and texture edits (With a WIP Katherine integration right [here](katherine_integration)!). In the future, Katherine will make a debut (one way or another). ([See future plans](repo_res/mds/plans.md))
 
 ## (Actual) in-game screenshots
 <img src="repo_res/pictures/interlandiafied_ingame_screenshot_2.webp" height="400">
