@@ -453,5 +453,5 @@ public licenses.
 
 Creative Commons may be contacted at creativecommons.org.
 
-Unlicensed:
+Unlicensed: <br>
 Copyright (C) 2026 ZeExotic42. All Rights Reserved.

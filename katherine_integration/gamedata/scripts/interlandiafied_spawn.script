@@ -9,16 +9,15 @@
 local squad_id = nil
 function spwan_katherine()
     if not has_alife_info("katherine_spawned") then
-        local squad = nil;
+        
         if not get_story_se_object("interlandian_katherine_ekaterina_erdmann_squad") then
             local smart = SIMBOARD.smarts_by_name["agr_smart_terrain_1_6_near_2"]
-            
-            squad = SIMBOARD:spawn_squad(smart, "interlandian_katherine_ekaterina_erdmann_squad")
+            local squad = SIMBOARD:spawn_squad(smart, "interlandian_katherine_ekaterina_erdmann_squad")
             squad.scripted_target = smart:name()
+            squad_id = squad.id
         end
 
         if get_story_se_object("interlandian_katherine_ekaterina_erdmann_squad") then
-            squad_id = squad.id
             give_info("katherine_spawned")
         end
     end

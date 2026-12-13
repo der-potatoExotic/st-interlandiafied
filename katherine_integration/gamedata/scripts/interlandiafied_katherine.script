@@ -5,22 +5,34 @@
 ]]
 
 function piss_off_katherine()
-    local kathy = level.get_target_obj()
-
-    if kathy then
-        kathy:set_relation(game_object.enemy, db.actor)
-    end
+    ui_debug_launcher.set_goodwill_squad_npc(level.get_target_obj(), db.actor, -5000)
 end
 
 
----comment
----@param dialog CPhrase
----@return
+---Katherine Erdmann greet
+---@param dialog CPhraseDialog
 function katherine_greet(dialog)
     if(dialog == nil) then return end
-    if not has_alife_info("katherine_ekaterina_erdmann_start1") then
-        ---@type CPhrase
-        local phrase_0 = dialog:AddPhrase("katherine_erdmann_dialog_start", "0", "", -10000)
-        
-    end
+    local phrase_0 = dialog:AddPhrase("katherine_erdmann_dialog_start", "0", "", -10000)
+    local phrase_1 = dialog:AddPhrase("katherine_erdmann_dialog_start_1", "1", "0", -10000)
+    local finished_text = strformat(game.translate_string("katherine_erdmann_dialog_start_2"), db.actor:character_name())
+    ---@cast finished_text -nil
+    local phrase_2 = dialog:AddPhrase(finished_text, "2", "1", -10000) 
+    local phrase_3 = dialog:AddPhrase("katherine_erdmann_dialog_start_3", "3", "2", -10000)
+    local phrase_4 = dialog:AddPhrase("katherine_erdmann_dialog_start_4", "4", "3", -10000)
+    local phrase_5 = dialog:AddPhrase("katherine_erdmann_dialog_start_5", "5", "4", -10000)
+    local phrase_6 = dialog:AddPhrase("katherine_erdmann_dialog_start_6", "6", "5", -10000)
+    local phrase_7 = dialog:AddPhrase("katherine_erdmann_dialog_start_end", "7", "6", -10000)
+    local helper = phrase_7:GetPhraseScript()
+    helper:AddGiveInfo("katherine_ekaterina_erdmann_start1")
+    helper:AddAction("dialogs.break_dialog")
+    
+end
+
+---Katherine Erdmann dialog greet
+---@param dialog CPhraseDialog
+function katherine_greet_dialog(dialog)
+    if(dialog == nil) then return end
+    local phrase_0 = dialog:AddPhrase("katherine_erdmann_dialog_start", "0", "", -100000)
+    
 end

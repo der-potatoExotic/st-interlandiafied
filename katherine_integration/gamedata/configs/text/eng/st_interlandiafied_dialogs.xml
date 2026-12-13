@@ -12,11 +12,14 @@
     <string id="katherine_erdmann_dialog_start">
         <text>Good day, dear citizen.</text>
     </string>
+    <string id="katherine_erdmann_dialog_start_new">
+        <text>Have we met before?</text>
+    </string>
     <string id="katherine_erdmann_dialog_start_1">
         <text>Hello.</text>
     </string>
     <string id="katherine_erdmann_dialog_start_2">
-        <text>Are you new around here? I haven't seen you before...</text>
+        <text>You look unfamiliar... are you new around here? I haven't seen you before...</text>
     </string>
     <string id="katherine_erdmann_dialog_start_3">
         <text>Yes, I am new here. Who are you?</text>
@@ -50,5 +53,14 @@
     </string>
     <string id="katherine_erdmann_ask_something">
         <text>I want to say something, Erdmann.</text>
+    </string>
+    <string id="katherine_erdmann_dialog_begin">
+        <text>What do you want?</text>
+    </string>
+    <string id="katherine_erdmann_dialog_main_cancel">
+        <text>Nevemind.</text>
+    </string>
+    <string id="katherine_erdmann_dialog_main_cancel_response">
+        <text>If you don't have anything to say then leave.</text>
     </string>
 </string_table>

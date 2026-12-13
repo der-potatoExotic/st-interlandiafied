@@ -1,0 +1,145 @@
+---@meta
+
+--[[
+    CREATED BY ZEEXOTIC42
+    LICENSED AS MIT
+    NOTE: LUALS META HELPER WHILST DEVELOPING THIS MOD
+]]
+
+
+--[[ 
+    Tutorial on how to use this file:
+    1. Get Visual Studio Code
+    2. Download this: https://marketplace.visualstudio.com/items?itemName=sumneko.lua
+    3. Add this funny json code below on settings.json (Or somewhere else):
+        "Lua.workspace.library": [
+            "xr_meta/folder/path"
+        ],
+
+        "files.associations": {
+            "*.meta": "lua"
+        },
+    4. Enjoy :)
+]]
+
+
+---@class CScriptIniFile
+---@overload fun(): CScriptIniFile
+ini_file = {}
+
+
+
+---@class CDialogScriptHelper
+local CDialogScriptHelper = {}
+
+---@param str string
+function CDialogScriptHelper:AddPrecondition(str) end
+
+---@param str string
+function CDialogScriptHelper:AddAction(str) end
+
+---@param str string
+function CDialogScriptHelper:AddHasInfo(str) end
+
+---@param str string
+function CDialogScriptHelper:AddDontHasInfo(str) end
+
+---@param str string
+function CDialogScriptHelper:AddGiveInfo(str) end
+
+---@param str string
+function CDialogScriptHelper:AddDisableInfo(str) end
+
+
+---@class CPhrase
+local CPhrase = {}
+
+---comment
+---@param text string
+function CPhrase:SetText(text) end
+
+---C++: GetPhraseHelper
+---@return CDialogScriptHelper
+function CPhrase:GetPhraseScript() end
+
+---@class CPhraseDialog
+local CPhraseDialog = {}
+
+---comment
+---@param text string
+---@param phrase_id string
+---@param prev_phrase_id string
+---@param goodwil_level integer
+---@return CPhrase
+function CPhraseDialog:AddPhrase(text, phrase_id, prev_phrase_id, goodwil_level) end
+
+
+---@class game_object
+---@field neutral integer
+---@field enemy integer
+---@field friend integer
+---@field id integer
+---@field scripted_target string
+game_object = {}
+
+---@return string
+function game_object:character_name() end
+
+---@return string
+function game_object:name() end
+
+---@param str string
+function game_object:set_squad_relation(str) end
+
+---@param state integer
+---@param obj game_object
+function game_object:set_relation(state, obj) end
+
+---@return integer
+function game_object:id() end
+
+---@class game
+game = {}
+
+---@param str string
+---@return string|nil
+function game.translate_string(str) end
+
+---@class db
+---@field actor game_object|nil
+db = {}
+
+
+---@class simulation_board
+---@overload fun(): simulation_board
+simulation_board = {}
+
+---@type game_object[]
+simulation_board.smarts_by_name = {}
+
+
+---@param smart game_object
+---@param id string
+---@return game_object
+function simulation_board:spawn_squad(smart, id) end
+
+
+---@class CLevel
+level = {}
+
+---@return game_object
+function level.get_target_obj() end
+
+
+---@class ui_debug_launcher
+ui_debug_launcher = {}
+
+
+---@param npc_1 game_object
+---@param npc_2 game_object
+---@param goodwill integer
+function ui_debug_launcher.set_goodwill_squad_npc(npc_1, npc_2, goodwill) end
+
+--[[
+        MODDED EXES
+]]

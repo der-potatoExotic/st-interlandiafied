@@ -5,7 +5,7 @@
 
 <w>
     <!-- LMAO this is only Katherine anyway -->
-    <file name="ui\misc\ui_interlandiafied_npcs.dds">
-        <texture id="ui_kathy_icon_dds" x="0" y="0" width="165" height="108"/>
+    <file name="ui\misc\ui_interlandiafied_npcs_v2.dds">
+        <texture id="ui_kathy_icon_dds" x="0" y="0" width="183" height="105"/>
     </file>
 </w>

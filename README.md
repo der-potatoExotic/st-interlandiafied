@@ -11,7 +11,7 @@ It's quite simple, really. There are very few Interlandia mods (As far as I know
 ## Features
 <img src="repo_res/anims/v2webp/EHEHEHEH.webp" height ="300">
 
-Currently, there are only text modifications and texture edits (With a WIP Katherine integration right [here](katherine_integration)!). In the future, Katherine will make a debut (one way or another). ([See future plans](repo_res/mds/plans.md))
+Currently, there are only text modifications and texture edits (Now a Katherine integration right [here](katherine_integration)!). In the future, there will be more stuff and maybe some custom models (one way or another). ([See future plans](repo_res/mds/plans.md))
 
 ## (Actual) in-game screenshots
 <img src="repo_res/pictures/interlandiafied_ingame_screenshot_2.webp" height="400">
@@ -24,6 +24,9 @@ Currently, there are only text modifications and texture edits (With a WIP Kathe
 [Myself](https://github.com/der-potatoExotic) lmao <br>
 See behind the scenes [here](repo_res/mds/bts.md).
 
+## LICENSE
+Arts (Including fanarts on Reddit and everywhere that I could find) that I may have taken just for this belongs to their respective creators.
+
 ## NOTE
 
-Don't like your art being inside this crappy repo? Just contact me, it's that simple and I will nuke it away lol
+Don't like your art(s) being inside this crappy repo? Just contact me, it's that simple and I will nuke it away lol
