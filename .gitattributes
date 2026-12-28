@@ -1,0 +1,3 @@
+*.script linguist-language=Lua
+*.script linguist-detectable
+*.ltx linguist-language=INI

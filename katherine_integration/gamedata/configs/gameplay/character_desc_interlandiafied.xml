@@ -17,14 +17,14 @@
         <terrain_sect>stalker_terrain</terrain_sect>
         <supplies>
             [spawn] \n
-            wpn_rpg7 = 1 \n <!-- PLEASE DO NOT REMOVE -->
+            wpn_rpg7_s = 1 \n <!-- PLEASE DO NOT REMOVE -->
             wpn_glock = 1 \n
             ammo_9x19_fmj = 1 \n
-            ammo_og-7b = 2 \n
+            ammo_og-7b = 10 \n
             wpn_knife = 1 \n
             army_patch = 1
         </supplies>
-        <rank>8000</rank>
+        <rank>6000</rank>
         <community>army</community>
         <reputation>2000</reputation>
         <!-- Remind me not to look at this site again: https://sdk.stalker-game.com/en/index.php?title=Creating_unique_NPCs -->
